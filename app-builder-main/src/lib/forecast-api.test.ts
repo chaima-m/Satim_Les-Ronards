@@ -30,17 +30,20 @@ describe("API transport retries", () => {
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
-  it("uses the dashboard forecast instead of requesting the same 24-hour forecast twice", async () => {
+  it("reuses the dashboard forecast for the first hour instead of generating another forecast", async () => {
     localStorage.setItem("tf_mobile_token", "test-token");
     const dashboardForecast = [{
       timestamp: "2026-10-31T12:00:00+01:00",
       predicted_volume: 120,
       baseline_volume: 110,
+    }, {
+      timestamp: "2026-10-31T13:00:00+01:00",
+      predicted_volume: 122,
+      baseline_volume: 111,
     }];
     const responses: Record<string, unknown> = {
       "/api/auth/me": { id: 1, email: "user@example.org", full_name: "Test User", role: "bank_admin", bank_id: 1, active: true },
       "/api/dashboard?bank_id=1": { forecast: dashboardForecast, forecast_model: "deploy_final CatBoost", forecast_artifact_cutoff: "2026-10-31T00:00:00+01:00", forecast_input_cutoff: "2026-10-31T12:00:00+01:00" },
-      "/api/forecasts?horizon_hours=1&bank_id=1": { data: [] },
       "/api/forecasts/history?limit=48&bank_id=1": [],
       "/api/alerts?bank_id=1": [],
       "/api/calendar/events?bank_id=1": [],
@@ -58,7 +61,10 @@ describe("API transport retries", () => {
     const data = await loadMobileData(1);
 
     expect(data.forecasts["24h"]).toEqual(dashboardForecast);
+    expect(data.forecasts["1h"]).toEqual(dashboardForecast.slice(0, 1));
     expect(data.forecastModel).toBe("deploy_final CatBoost");
-    expect(fetchMock.mock.calls.map(([url]) => String(url))).not.toContain("/api/forecasts?horizon_hours=24&bank_id=1");
+    const requests = fetchMock.mock.calls.map(([url]) => String(url));
+    expect(requests).not.toContain("/api/forecasts?horizon_hours=1&bank_id=1");
+    expect(requests).not.toContain("/api/forecasts?horizon_hours=24&bank_id=1");
   });
 });
