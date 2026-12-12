@@ -171,6 +171,7 @@ def forecast(
     channel: str | None = None,
     tx_type: str | None = None,
     exclude_event_id: int | None = None,
+    include_all_channels: bool = False,
 ) -> tuple[list[dict], dict]:
     """Run deploy_final against refreshed database observations and persist its snapshot."""
     if not 1 <= hours <= 720:
@@ -195,7 +196,12 @@ def forecast(
             raise HTTPException(404, "Bank not found.")
         try:
             points, info = generate_forecast(
-                db, bank, hours, channel, exclude_event_id=exclude_event_id
+                db,
+                bank,
+                hours,
+                channel,
+                exclude_event_id=exclude_event_id,
+                include_all_channels=include_all_channels,
             )
         except UnsupportedDeployedModelSelection as exc:
             points, events_considered = _adjust_for_events(

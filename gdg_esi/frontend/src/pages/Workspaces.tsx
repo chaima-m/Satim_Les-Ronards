@@ -23,10 +23,20 @@ export function Forecasting() {
   const load = async () => {
     const sequence = ++loadSequence.current
     setLoading(true); setError(''); setNotice('')
-    try { const params = new URLSearchParams({horizon_hours:String(hours)}); if(channel) params.set('channel', channel); if(txType) params.set('tx_type', txType); const [forecast, metrics] = await Promise.all([forecastService.get(hours, channel || undefined, txType || undefined), api<any>(`/forecasts/evaluation?${params}`)]); if (sequence === loadSequence.current) { setResult(forecast); setEvaluation(metrics) } }
+    try { const forecast = await forecastService.get(hours, channel || undefined, txType || undefined); if (sequence === loadSequence.current) setResult(forecast) }
     catch (e) { if (sequence === loadSequence.current) setError(e instanceof Error ? e.message : 'Unable to retrieve forecast data.') }
     finally { if (sequence === loadSequence.current) setLoading(false) }
   }
+  useEffect(() => {
+    let active = true
+    const params = new URLSearchParams({horizon_hours:'24'})
+    if(channel) params.set('channel', channel)
+    if(txType) params.set('tx_type', txType)
+    api<any>(`/forecasts/evaluation?${params}`)
+      .then(metrics => { if (active) setEvaluation(metrics) })
+      .catch(e => { if (active) setEvaluation({note: `Evaluation metadata unavailable: ${e instanceof Error ? e.message : 'request failed'}`}) })
+    return () => { active = false }
+  }, [channel, txType])
   useEffect(() => {
     const timer = window.setTimeout(() => void load(), 200)
     return () => window.clearTimeout(timer)
@@ -40,7 +50,7 @@ export function Forecasting() {
   }, [channel, txType])
   useEffect(() => {
     eventCategoryService.list().then(setCategories).catch(e => setEventError(e instanceof Error ? e.message : 'Unable to load event categories.'))
-    dashboardService.get().then((data: any) => setChannels((data.channel_mix || []).map((item: any) => String(item.name)).filter(Boolean)))
+    dashboardService.get(false).then((data: any) => setChannels((data.channel_mix || []).map((item: any) => String(item.name)).filter(Boolean)))
       .catch(e => setEventError(e instanceof Error ? e.message : 'Unable to load available channels.'))
   }, [])
   const points = useMemo(() => {

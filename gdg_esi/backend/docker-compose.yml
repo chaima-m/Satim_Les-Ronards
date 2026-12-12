@@ -24,7 +24,7 @@ services:
     volumes:
       - .:/app:ro
       - ../student_pack_devFest:/data/student_pack_devFest:ro
-      - ../../deploy_final:/models/deploy_final:ro
+      - "../../deploy_final (3):/models/deploy_final:ro"
     command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"
     healthcheck:
       test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=2).read()"]
@@ -47,7 +47,7 @@ services:
     volumes:
       - .:/app:ro
       - ../student_pack_devFest:/data/student_pack_devFest:ro
-      - ../../deploy_final:/models/deploy_final:ro
+      - "../../deploy_final (3):/models/deploy_final:ro"
     command: python -m app.workers.forecast_alerts
 volumes:
   postgres_data:

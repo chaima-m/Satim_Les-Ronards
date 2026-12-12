@@ -1,0 +1,244 @@
+{
+  "T0": "2025-01-01 00:00:00",
+  "series": [
+    {
+      "bank_id": "BNK_01",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "TPE"
+    }
+  ],
+  "banks": [
+    "BNK_01",
+    "BNK_02",
+    "BNK_03",
+    "BNK_04",
+    "BNK_05"
+  ],
+  "regions": {
+    "BNK_01": [
+      "centre",
+      "est",
+      "ouest"
+    ],
+    "BNK_02": [
+      "centre",
+      "ouest"
+    ],
+    "BNK_03": [
+      "centre",
+      "est",
+      "ouest",
+      "sud"
+    ],
+    "BNK_04": [
+      "centre",
+      "est",
+      "ouest"
+    ],
+    "BNK_05": [
+      "centre",
+      "ouest"
+    ]
+  },
+  "capacity": {
+    "BNK_01": 18200.0,
+    "BNK_02": 24500.0,
+    "BNK_03": 44500.0,
+    "BNK_04": 13200.0,
+    "BNK_05": 13500.0
+  },
+  "categories": [
+    "activite_touristique",
+    "billetterie_en_ligne",
+    "campagne_de_factures",
+    "campagne_de_souscription",
+    "echeance_administrative_ou_financiere",
+    "fete_religieuse",
+    "jour_ferie_national",
+    "maintenance_ou_incident_planifie",
+    "mise_en_service_d_un_service_numerique",
+    "promotion_commercant",
+    "ramadan",
+    "rentree_scolaire",
+    "salaires_pensions_prestations",
+    "soldes_et_campagnes_commerciales",
+    "sport",
+    "tranche_aadl"
+  ],
+  "effects": {
+    "jour_ferie_national|ECOMMERCE": 0.17135918009382545,
+    "*|ECOMMERCE": 0.13532380095124905,
+    "jour_ferie_national|GAB": -0.10781786825281896,
+    "*|GAB": 0.0694006163614872,
+    "jour_ferie_national|GUICHET": 0.0,
+    "*|GUICHET": 0.0,
+    "jour_ferie_national|MOBILE": 0.05555926016246584,
+    "*|MOBILE": 0.11368747010570392,
+    "jour_ferie_national|TPE": 0.15800451478950317,
+    "*|TPE": 0.11302023196011242,
+    "ramadan|ECOMMERCE": 0.05131485248623924,
+    "ramadan|GAB": 0.192101863270407,
+    "ramadan|GUICHET": 0.0,
+    "ramadan|MOBILE": 0.09031152161851887,
+    "ramadan|TPE": 0.09066326857213414,
+    "fete_religieuse|ECOMMERCE": -0.17341196423996819,
+    "fete_religieuse|GAB": 0.28487798136400183,
+    "fete_religieuse|MOBILE": 0.1589345975723997,
+    "fete_religieuse|TPE": 0.09447377530823406,
+    "fete_religieuse|GUICHET": 0.0,
+    "salaires_pensions_prestations|GAB": 0.06467335033857054,
+    "salaires_pensions_prestations|GUICHET": 0.0,
+    "salaires_pensions_prestations|MOBILE": 0.0771707532500877,
+    "salaires_pensions_prestations|ECOMMERCE": 0.12546334742368428,
+    "salaires_pensions_prestations|TPE": 0.10067497020612595,
+    "rentree_scolaire|ECOMMERCE": 0.217781957961618,
+    "rentree_scolaire|MOBILE": 0.17809384720058757,
+    "rentree_scolaire|GAB": 0.04084749647742489,
+    "rentree_scolaire|TPE": 0.10752527387595795,
+    "activite_touristique|ECOMMERCE": 0.07135455587544699,
+    "activite_touristique|GAB": 0.05979671008566942,
+    "activite_touristique|TPE": 0.10385302733506865,
+    "activite_touristique|MOBILE": 0.10182093404207808,
+    "soldes_et_campagnes_commerciales|ECOMMERCE": 0.22144892425672227,
+    "soldes_et_campagnes_commerciales|TPE": 0.1754130304779401,
+    "soldes_et_campagnes_commerciales|GAB": 0.17194776992080468,
+    "soldes_et_campagnes_commerciales|MOBILE": 0.6153846705933689,
+    "sport|ECOMMERCE": -0.08181574545838614,
+    "sport|GAB": -0.15953791787672092,
+    "sport|MOBILE": -0.07671307154982236,
+    "sport|TPE": -0.15445299383375669,
+    "echeance_administrative_ou_financiere|ECOMMERCE": 0.15780320980334261,
+    "echeance_administrative_ou_financiere|GUICHET": 0.0,
+    "echeance_administrative_ou_financiere|MOBILE": 0.12634888671614558,
+    "tranche_aadl|ECOMMERCE": 0.4299558549050769,
+    "tranche_aadl|GUICHET": 0.0,
+    "tranche_aadl|MOBILE": 0.4175728784198082,
+    "campagne_de_factures|ECOMMERCE": 0.19546749226797244,
+    "campagne_de_factures|GAB": -0.009014377284007545,
+    "campagne_de_factures|MOBILE": 0.1904119734565115,
+    "campagne_de_factures|TPE": -0.040544395172420956,
+    "maintenance_ou_incident_planifie|ECOMMERCE": -0.4823188928355785,
+    "maintenance_ou_incident_planifie|MOBILE": -0.329231466359386,
+    "campagne_de_souscription|GUICHET": 0.0,
+    "campagne_de_souscription|MOBILE": 0.42577219287393786,
+    "billetterie_en_ligne|ECOMMERCE": 0.6571730594665206,
+    "billetterie_en_ligne|MOBILE": 0.6153656236851984,
+    "promotion_commercant|MOBILE": -0.045003436931902896,
+    "promotion_commercant|TPE": 0.03523076702737435,
+    "mise_en_service_d_un_service_numerique|ECOMMERCE": -0.009791387154818322,
+    "mise_en_service_d_un_service_numerique|MOBILE": 0.3988509196786166,
+    "mise_en_service_d_un_service_numerique|TPE": 0.1847312500489275,
+    "campagne_de_factures|GUICHET": 0.0,
+    "promotion_commercant|ECOMMERCE": 0.3543056599772788,
+    "campagne_de_souscription|ECOMMERCE": 0.23537034732215206,
+    "campagne_de_souscription|GAB": 0.4846678614979033,
+    "promotion_commercant|GAB": -0.011702096252184355
+  },
+  "picks": {
+    "0": "catboost",
+    "1": "catboost",
+    "2": "catboost",
+    "3": "catboost"
+  },
+  "tau": {
+    "0": 0.35,
+    "1": 0.35,
+    "2": 0.35,
+    "3": 0.35
+  }
+}

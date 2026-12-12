@@ -27,7 +27,7 @@ def test_supplied_catboost_bundle_runs_supported_horizons_and_has_holdout_metric
         assert ordinary[horizon]["wape"] < baseline[horizon]["wape"]
 
 
-def test_forecast_api_service_persists_deploy_final_predictions():
+def test_forecast_api_service_persists_deploy_final_predictions(monkeypatch):
     engine = create_engine("sqlite://", connect_args={"check_same_thread": False}, poolclass=StaticPool)
     Base.metadata.create_all(engine)
     factory = sessionmaker(bind=engine, expire_on_commit=False)
@@ -39,15 +39,36 @@ def test_forecast_api_service_persists_deploy_final_predictions():
                 channel="TPE", tx_type="ACHAT", volume=10, source="dataset"))
             db.commit()
             points, info = forecast(db, bank.id, 720)
-            assert info["selected_model"] == "deploy_final CatBoost"
+            assert info["selected_model"] == "deploy_final CatBoost (peak-aware)"
+            assert info["forecast_strategy"] == "peaks"
             assert info["validation"] is None
             assert info["supported_horizons"] == [1, 24, 168, 720]
             assert len(points) == 720
             assert db.scalar(select(func.count(Forecast.id))) == 720
             stored = db.scalar(select(Forecast).order_by(Forecast.forecast_at).limit(1))
-            assert stored.model_name == "deploy_final CatBoost"
+            assert stored.model_name == "deploy_final CatBoost (peak-aware)"
             assert stored.forecast_origin is not None
             assert stored.alert_probability is not None
             assert stored.is_demo is False
+            channel_points, channel_info = forecast(db, bank.id, 24, channel="TPE")
+            assert channel_info["forecast_strategy"] == "peaks"
+            assert len(channel_points) == 24
+            assert all("alert_level" in point for point in channel_points)
+            assert all("alert_should_notify" in point for point in channel_points)
+            monkeypatch.setattr(
+                "app.services.deployed_forecast._score_alert_policies",
+                lambda *_args, **_kwargs: {
+                    ("tpe", lead): {
+                        "probability": 0.9,
+                        "threshold_volume": 100,
+                        "level": "Warning",
+                        "model_horizon": 24,
+                    }
+                    for lead in (1, 25)
+                },
+            )
+            warning_points, _ = forecast(db, bank.id, 25, channel="TPE")
+            assert warning_points[0]["alert_should_notify"] is True
+            assert warning_points[-1]["alert_should_notify"] is False
     finally:
         engine.dispose()

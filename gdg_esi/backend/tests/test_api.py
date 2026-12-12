@@ -104,6 +104,27 @@ def test_dashboard_includes_model_metadata_without_changing_forecast_data(client
     assert result["forecast_input_cutoff"] is not None
 
 
+def test_dashboard_can_skip_forecast_generation(client, monkeypatch):
+    import app.routers.api as api_router
+
+    def unexpected_forecast(*_args, **_kwargs):
+        pytest.fail("A metadata-only dashboard request must not run forecast inference.")
+
+    monkeypatch.setattr(api_router, "forecast", unexpected_forecast)
+    bank_user = token(client, "bank1@example.org")
+
+    response = client.get(
+        "/api/dashboard?bank_id=1&include_forecast=false",
+        headers=auth(bank_user),
+    )
+
+    assert response.status_code == 200
+    result = response.json()
+    assert result["forecast"] == []
+    assert result["channel_mix"] == [{"name": "TPE", "transactions": 37200, "share_pct": 100.0}]
+    assert result["data_notice"] == "Forecast generation was skipped for this dashboard request."
+
+
 def test_forecast_evaluation_metadata_does_not_run_forecast(client, monkeypatch):
     import app.routers.api as api_router
 
@@ -120,7 +141,7 @@ def test_forecast_evaluation_metadata_does_not_run_forecast(client, monkeypatch)
 
     assert response.status_code == 200
     result = response.json()
-    assert result["selected_model"] == "deploy_final CatBoost"
+    assert result["selected_model"] == "deploy_final CatBoost (peak-aware)"
     assert result["horizon_hours"] == 48
     assert result["available"] is False
     assert result["validation"] is None
@@ -486,6 +507,67 @@ def test_forecast_alert_generation_and_acknowledgement(client):
     assert client.get("/api/notifications", headers=auth(token(client, "bank2@example.org"))).json() == []
     action = client.post(f"/api/alerts/{item['id']}/acknowledge", headers=auth(bank_one))
     assert action.status_code == 200 and action.json()["status"] == "acknowledged"
+
+
+def test_model_warning_notifications_stop_after_24_hours(client, monkeypatch):
+    import app.services.alert_service as alert_service
+
+    bank_user = token(client, "bank1@example.org")
+    now = datetime.now(timezone.utc)
+    points = [
+        {
+            "timestamp": (now + timedelta(hours=1)).isoformat(),
+            "predicted_volume": 130, "baseline_volume": 100,
+            "usual_volume": 100, "lower_bound": 90, "upper_bound": 140,
+            "alert_probability": 0.4, "alert": False, "alert_level": "Watch",
+            "alert_model_horizon": 24, "threshold_volume": 125, "channel": "TPE",
+            "alert_should_notify": False,
+        },
+        {
+            "timestamp": (now + timedelta(hours=2)).isoformat(),
+            "predicted_volume": 100, "baseline_volume": 100,
+            "usual_volume": 100, "lower_bound": 90, "upper_bound": 110,
+            "alert_probability": 0.4, "alert": False, "alert_level": "Watch",
+            "alert_model_horizon": 24, "threshold_volume": 125, "channel": "ecommerce",
+            "alert_should_notify": False,
+        },
+        {
+            "timestamp": (now + timedelta(hours=24)).isoformat(),
+            "predicted_volume": 100, "baseline_volume": 100,
+            "usual_volume": 100, "lower_bound": 90, "upper_bound": 110,
+            "alert_probability": 0.9, "alert": True, "alert_level": "Warning",
+            "alert_model_horizon": 24, "threshold_volume": 95, "channel": "MOBILE",
+            "alert_should_notify": True,
+        },
+        {
+            "timestamp": (now + timedelta(hours=25)).isoformat(),
+            "predicted_volume": 100, "baseline_volume": 100,
+            "usual_volume": 100, "lower_bound": 90, "upper_bound": 110,
+            "alert_probability": 0.9, "alert": True, "alert_level": "Warning",
+            "alert_model_horizon": 24, "threshold_volume": 95, "channel": "GAB",
+            "alert_should_notify": False,
+        },
+    ]
+    notified_channels = []
+    monkeypatch.setattr(alert_service, "forecast", lambda *_args, **_kwargs: (
+        points, {"selected_model": "test-model", "forecast_origin": now.isoformat()},
+    ))
+    monkeypatch.setattr(
+        alert_service,
+        "notify_forecast_alert",
+        lambda _db, alert: notified_channels.append(alert.metrics["channel"]),
+    )
+
+    response = client.post(
+        "/api/alerts/generate?bank_id=1&horizon_hours=720",
+        headers=auth(bank_user),
+    )
+
+    assert response.status_code == 200, response.text
+    alerts = response.json()
+    assert len(alerts) == 4
+    assert notified_channels == ["TPE", "MOBILE"]
+    assert alerts[-1]["metrics"]["model_notification_due"] is False
 
 
 def test_assistant_uses_authorized_aggregates_and_persists_follow_up_history(client, monkeypatch):

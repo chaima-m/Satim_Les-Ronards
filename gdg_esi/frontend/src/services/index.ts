@@ -2,7 +2,9 @@ import { api } from './api'
 import { useAppStore } from '../store/useAppStore'
 export const authService = { async login(email: string, password: string) { return api<any>('/auth/login', { method: 'POST', body: JSON.stringify({ email, password }) }) } }
 export const dashboardService = {
-  async get() { return api<any>('/dashboard') },
+  async get(includeForecast = true) {
+    return api<any>(`/dashboard${includeForecast ? '' : '?include_forecast=false'}`)
+  },
   async history(limit = 168, channel?: string, txType?: string): Promise<any[]> {
     const q = new URLSearchParams({ limit: String(limit) })
     if (channel) q.set('channel', channel)

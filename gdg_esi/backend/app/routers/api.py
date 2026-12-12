@@ -53,10 +53,10 @@ def _event_payload(event: Event, user: User) -> dict:
 def _store_model_catalog() -> list[dict]:
     return [
         {
-            "model": "deploy_final CatBoost",
+            "model": "deploy_final CatBoost (peak-aware)",
             "horizon_hours": hours,
             "evaluation_available": False,
-            "note": "The deployed artifact bundle does not include a separate evaluation report.",
+            "note": "The selected peak-aware artifact bundle does not include machine-readable evaluation metrics.",
         }
         for hours in (1, 24, 168, 720)
     ]
@@ -366,7 +366,12 @@ def convert_event_suggestion(suggestion_id: int, body: EventCreate | None = None
 
 
 @router.get("/dashboard")
-def dashboard(bank_id: int | None = None, db: Session = Depends(get_db), user: User = Depends(current_user)):
+def dashboard(
+    bank_id: int | None = None,
+    include_forecast: bool = True,
+    db: Session = Depends(get_db),
+    user: User = Depends(current_user),
+):
     if user.role == Role.CENTRAL_ADMIN and bank_id is None:
         bank_ids = list(db.scalars(select(Bank.id)))
     else:
@@ -374,7 +379,7 @@ def dashboard(bank_id: int | None = None, db: Session = Depends(get_db), user: U
     tx_count = db.scalar(select(func.coalesce(func.sum(Transaction.volume), 0)).where(Transaction.bank_id.in_(bank_ids), Transaction.source == "dataset"))
     open_alerts = db.scalar(select(func.count(Alert.id)).where(Alert.bank_id.in_(bank_ids), Alert.status == "open"))
     training_cutoff = db.scalar(select(func.max(Transaction.occurred_at)).where(Transaction.bank_id.in_(bank_ids), Transaction.source == "dataset"))
-    forecast_results = [forecast(db, bid, 24) for bid in bank_ids]
+    forecast_results = [forecast(db, bid, 24) for bid in bank_ids] if include_forecast else []
     forecasts = [result[0] for result in forecast_results]
     forecast_info = forecast_results[0][1] if forecast_results else {}
     forecast_data = []
@@ -394,6 +399,13 @@ def dashboard(bank_id: int | None = None, db: Session = Depends(get_db), user: U
         ((Event.bank_id.in_(bank_ids)) | ((Event.bank_id.is_(None)) & (Event.visibility == "published"))))
         .order_by(Event.starts_at).limit(5)).all()
     origin = (datetime.fromisoformat(forecast_data[0]["timestamp"]) - timedelta(hours=1)).isoformat() if forecast_data else None
+    data_notice = (
+        f"Forecasts are estimates generated from transaction history through {training_cutoff}."
+        if forecast_data
+        else "Forecast generation was skipped for this dashboard request."
+        if not include_forecast
+        else "No forecast data is available for this selection."
+    )
     return {"bank_id": bank_ids[0] if len(bank_ids) == 1 else None, "transaction_volume": tx_count,
             "open_alerts": open_alerts, "forecast": forecast_data, "forecast_is_demo": False,
             "forecast_origin": origin,
@@ -404,9 +416,7 @@ def dashboard(bank_id: int | None = None, db: Session = Depends(get_db), user: U
             "channel_mix": channel_mix,
             "upcoming_events": [{"id": e.id, "title": e.title, "starts_at": e.starts_at, "ends_at": e.ends_at,
                 "status": e.status, "category": e.category, "impact_level": e.impact_level} for e in upcoming],
-            "data_notice": ("The frozen CatBoost model starts from 2026-10-31 and replays up to 720 forecast hours into November. "
-                "November actuals are not in the supplied training file." if forecast_data and forecast_data[0].get("model") == "CatBoost ordinary blend" else
-                "Forecasts use supplied history through 2026-10-31; no later actual transactions are available.")}
+            "data_notice": data_notice}
 
 
 @router.get("/forecasts")

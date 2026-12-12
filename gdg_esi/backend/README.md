@@ -5,7 +5,7 @@ The FastAPI backend is shared by the web and mobile applications. It owns authen
 ## Run locally with Docker Compose
 
 1. Copy `.env.example` to `.env` if you do not already have a configured environment file. Set a strong `SECRET_KEY`, database settings, and the server-side `LLM_API_KEY`. Keep `.env` private (`chmod 600 .env`).
-2. The Compose file mounts the sibling `deploy_final` directory read-only at `/models/deploy_final`.
+2. The Compose file mounts the sibling `deploy_final (3)` directory read-only at `/models/deploy_final`.
 3. Start the platform from this directory:
 
    ```sh
@@ -16,7 +16,7 @@ The FastAPI backend is shared by the web and mobile applications. It owns authen
 
 ## Deployed forecasting model
 
-The backend loads `deploy_final/forecaster.py` and its `volume_model` artifacts; it does not retrain, alter, or write to the model bundle. For each request, it refreshes the selected bank's hourly channel history from imported `transactions` and applies authorized, approved events. Supported horizons are +1h, +24h, +168h, and +720h.
+The backend loads `deploy_final (3)/forecaster.py`, the normal and peak-aware volume artifacts, and the notebook-trained `alert_policies.joblib`; it does not retrain, alter, or write to these model artifacts. The shipped policy artifact selects the `peaks` forecast strategy, so production forecasts use `volume_model_peaks`. The alert policy artifact was serialized with scikit-learn 1.6.1, so `requirements.txt` pins that runtime version. For each request, the backend refreshes the selected bank's hourly channel history from imported `transactions` and applies authorized, approved events. Supported horizons are +1h, +24h, +168h, and +720h.
 
 Forecast outputs, uncertainty bounds, alert probabilities, and event deltas are estimates. Actual results may differ. The evaluation bundle did not include an evaluation report, so the API reports evaluation metrics as unavailable rather than reusing metrics from the previous model. Capacity risk is flagged only when forecast uncertainty bounds are compared with the bank's configured `capacity_tx_per_hour`.
 
@@ -24,7 +24,7 @@ The shipped model contains five bank codes and channel series. Banks/channels no
 
 ## Forecast alerts and notifications
 
-`forecast-alert-worker` refreshes forecasts and evaluates model alert flags, configured alert rules, and capacity thresholds every `FORECAST_ALERT_INTERVAL_SECONDS` (default 300). Alerts are persisted and deduplicated by bank, channel, and forecast time. Forecast-alert notifications go only to active users of the affected bank. Pending event-review notifications go only to that bank's administrators; an approval/rejection notification goes to the event submitter.
+`forecast-alert-worker` refreshes forecasts and evaluates the notebook-trained alert policies, configured alert rules, and capacity thresholds every `FORECAST_ALERT_INTERVAL_SECONDS` (default 300). Model `Warning` alerts notify users only when the forecast lead is at most 24 hours; longer-lead `Warning` and `Watch` alerts are stored without model-triggered notifications. An explicitly configured alert rule or capacity threshold can still independently trigger a notification. Alerts are persisted and deduplicated by bank, channel, and forecast time. Forecast-alert notifications go only to active users of the affected bank. Pending event-review notifications go only to that bank's administrators; an approval/rejection notification goes to the event submitter.
 
 The clients poll for new notifications, and users can mark them read:
 
