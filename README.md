@@ -128,6 +128,3 @@ npm run build
 
 For a full local smoke test, check `/health`, sign in to each client, view a dashboard and forecast, submit and review an event using the matching roles, check notification read status, and ask the assistant a question that requires database data.
 
-## Configuration and secrets
-
-The repository includes `.env.example` templates for the backend and both clients. Copy a template to `.env` for local use and fill in required values locally. Actual `.env` files, API keys, passwords, database credentials, and signing secrets must stay out of version control.
