@@ -1,0 +1,254 @@
+audit_id,entity_type,entity_id,action,actor_user_id,action_timestamp,field_changed,old_value,new_value,comment
+AUD_00001,calendar_event,CAL_0001,CREATE,USR_ADM_00,2024-12-11T10:04:09+01:00,validation_status,,confirmé,Saisie référentiel 2025 (jour férié national) : Jour de l'An 2025.
+AUD_00002,calendar_event,CAL_0002,CREATE,USR_ADM_00,2024-12-11T10:07:05+01:00,validation_status,,confirmé,Saisie référentiel 2025 (jour férié national) : Yennayer — Nouvel An Amazigh 2025.
+AUD_00003,calendar_event,CAL_0003,CREATE,USR_ADM_00,2024-12-11T10:09:59+01:00,validation_status,,confirmé,Saisie référentiel 2025 (jour férié national) : Fête Internationale du Travail 2025.
+AUD_00004,calendar_event,CAL_0004,CREATE,USR_ADM_00,2024-12-11T10:12:08+01:00,validation_status,,confirmé,Saisie référentiel 2025 (jour férié national) : Fête de l'Indépendance et de la Jeunesse 2025.
+AUD_00005,calendar_event,CAL_0005,CREATE,USR_ADM_00,2024-12-11T10:14:02+01:00,validation_status,,confirmé,Saisie référentiel 2025 (jour férié national) : Anniversaire du Déclenchement de la Révolution (1er Novembre 2025).
+AUD_00006,calendar_event,CAL_0012,CREATE,USR_ADM_00,2024-12-12T10:11:31+01:00,validation_status,,estimé,Saisie référentiel 2025 (fête religieuse) : Pré-Aïd el-Fitr 2025 (1446 H).
+AUD_00007,calendar_event,CAL_0013,CREATE,USR_ADM_00,2024-12-12T10:12:44+01:00,validation_status,,estimé,Saisie référentiel 2025 (fête religieuse) : Aïd el-Fitr 2025 (1446 H).
+AUD_00008,calendar_event,CAL_0014,CREATE,USR_ADM_00,2024-12-12T10:14:15+01:00,validation_status,,estimé,Saisie référentiel 2025 (fête religieuse) : Pré-Aïd el-Adha & Jour d'Arafat 2025 (1446 H).
+AUD_00009,calendar_event,CAL_0015,CREATE,USR_ADM_00,2024-12-12T10:14:55+01:00,validation_status,,estimé,Saisie référentiel 2025 (fête religieuse) : Aïd el-Adha 2025 (1446 H).
+AUD_00010,calendar_event,CAL_0016,CREATE,USR_ADM_00,2024-12-12T10:19:16+01:00,validation_status,,estimé,Saisie référentiel 2025 (fête religieuse) : Awal Mouharram 1447 H.
+AUD_00011,calendar_event,CAL_0017,CREATE,USR_ADM_00,2024-12-12T10:23:49+01:00,validation_status,,estimé,Saisie référentiel 2025 (fête religieuse) : Achoura 2025 (1447 H).
+AUD_00012,calendar_event,CAL_0018,CREATE,USR_ADM_00,2024-12-12T10:28:11+01:00,validation_status,,estimé,Saisie référentiel 2025 (fête religieuse) : Mawlid Ennabaoui Echarif 2025 (1447 H).
+AUD_00013,calendar_event,CAL_0011,CREATE,USR_ADM_00,2024-12-12T12:18:37+01:00,validation_status,,estimé,Saisie référentiel 2025 (Ramadan) : Mois sacré de Ramadan 2025 (1446 H).
+AUD_00014,calendar_event,CAL_0027,CREATE,USR_ADM_00,2024-12-15T12:18:56+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-01).
+AUD_00015,calendar_event,CAL_0028,CREATE,USR_ADM_00,2024-12-15T12:23:26+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-01).
+AUD_00016,calendar_event,CAL_0029,CREATE,USR_ADM_00,2024-12-15T12:26:08+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-02).
+AUD_00017,calendar_event,CAL_0030,CREATE,USR_ADM_00,2024-12-15T12:26:49+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-02).
+AUD_00018,calendar_event,CAL_0031,CREATE,USR_ADM_00,2024-12-15T12:29:56+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-03).
+AUD_00019,calendar_event,CAL_0032,CREATE,USR_ADM_00,2024-12-15T12:32:52+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-03) (paie anticipée avant l'Aïd).
+AUD_00020,calendar_event,CAL_0033,CREATE,USR_ADM_00,2024-12-15T12:33:54+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-04).
+AUD_00021,calendar_event,CAL_0034,CREATE,USR_ADM_00,2024-12-15T12:37:33+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-04).
+AUD_00022,calendar_event,CAL_0035,CREATE,USR_ADM_00,2024-12-15T12:38:43+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-05).
+AUD_00023,calendar_event,CAL_0036,CREATE,USR_ADM_00,2024-12-15T12:42:28+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-05).
+AUD_00024,calendar_event,CAL_0037,CREATE,USR_ADM_00,2024-12-15T12:44:49+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-06).
+AUD_00025,calendar_event,CAL_0038,CREATE,USR_ADM_00,2024-12-15T12:45:25+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-06).
+AUD_00026,calendar_event,CAL_0039,CREATE,USR_ADM_00,2024-12-15T12:50:06+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-07).
+AUD_00027,calendar_event,CAL_0040,CREATE,USR_ADM_00,2024-12-15T12:51:23+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-07).
+AUD_00028,calendar_event,CAL_0041,CREATE,USR_ADM_00,2024-12-15T12:54:29+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-08).
+AUD_00029,calendar_event,CAL_0042,CREATE,USR_ADM_00,2024-12-15T12:55:50+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-08).
+AUD_00030,calendar_event,CAL_0043,CREATE,USR_ADM_00,2024-12-15T13:00:22+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-09).
+AUD_00031,calendar_event,CAL_0044,CREATE,USR_ADM_00,2024-12-15T13:04:05+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-09).
+AUD_00032,calendar_event,CAL_0045,CREATE,USR_ADM_00,2024-12-15T13:08:05+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-10).
+AUD_00033,calendar_event,CAL_0046,CREATE,USR_ADM_00,2024-12-15T13:10:30+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-10).
+AUD_00034,calendar_event,CAL_0047,CREATE,USR_ADM_00,2024-12-15T13:13:04+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-11).
+AUD_00035,calendar_event,CAL_0048,CREATE,USR_ADM_00,2024-12-15T13:16:20+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-11).
+AUD_00036,calendar_event,CAL_0049,CREATE,USR_ADM_00,2024-12-15T13:20:15+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2025-12).
+AUD_00037,calendar_event,CAL_0050,CREATE,USR_ADM_00,2024-12-15T13:24:25+01:00,validation_status,,confirmé,Saisie référentiel 2025 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2025-12).
+AUD_00038,calendar_event,CAL_0079,CREATE,USR_ADM_00,2024-12-16T09:28:35+01:00,validation_status,,confirmé,Saisie référentiel 2025 (activité touristique) : Saison Estivale & Tourisme Littoral 2025.
+AUD_00039,calendar_event,CAL_0080,CREATE,USR_ADM_00,2024-12-16T09:30:41+01:00,validation_status,,confirmé,Saisie référentiel 2025 (activité touristique) : Foire Internationale d'Alger — FIA 2025 (SAFEX).
+AUD_00040,calendar_event,CAL_0081,CREATE,USR_ADM_00,2024-12-16T09:31:53+01:00,validation_status,,confirmé,Saisie référentiel 2025 (activité touristique) : Salon International du Livre d'Alger — SILA 2025 (SAFEX).
+AUD_00041,calendar_event,CAL_0082,CREATE,USR_ADM_00,2024-12-16T09:33:17+01:00,validation_status,,confirmé,Saisie référentiel 2025 (activité touristique) : Salon Commercial & Automnal d'Oran 2025 (CCO).
+AUD_00042,calendar_event,CAL_0083,CREATE,USR_ADM_00,2024-12-16T09:37:22+01:00,validation_status,,confirmé,Saisie référentiel 2025 (activité touristique) : Foire de la Production Algérienne — FPA 2025 & Tourisme Saharien.
+AUD_00043,calendar_event,CAL_0075,CREATE,USR_ADM_00,2024-12-16T10:57:44+01:00,validation_status,,confirmé,Saisie référentiel 2025 (rentrée scolaire) : Inscriptions Universitaires Nouveaux Bacheliers — PROGRES / ONOU 2025.
+AUD_00044,calendar_event,CAL_0076,CREATE,USR_ADM_00,2024-12-16T11:01:53+01:00,validation_status,,confirmé,Saisie référentiel 2025 (rentrée scolaire) : Rentrée Scolaire & Réinscriptions Universitaires 2025.
+AUD_00045,calendar_event,CAL_0089,CREATE,USR_ADM_00,2024-12-17T09:10:17+01:00,validation_status,,confirmé,Saisie référentiel 2025 (soldes et campagnes commerciales) : Soldes d'Hiver 2025.
+AUD_00046,calendar_event,CAL_0090,CREATE,USR_ADM_00,2024-12-17T09:13:19+01:00,validation_status,,confirmé,Saisie référentiel 2025 (soldes et campagnes commerciales) : Soldes d'Été 2025.
+AUD_00047,calendar_event,CAL_0093,CREATE,USR_ADM_00,2024-12-17T09:13:59+01:00,validation_status,,confirmé,Saisie référentiel 2025 (soldes et campagnes commerciales) : Black Friday / Cyber Weekend 2025.
+AUD_00048,calendar_event,CAL_0095,CREATE,USR_ADM_00,2024-12-18T09:12:11+01:00,validation_status,,confirmé,Saisie référentiel 2025 (sport) : Match Éliminatoire Équipe Nationale d'Algérie (Stade Hocine Aït Ahmed).
+AUD_00049,calendar_event,CAL_0096,CREATE,USR_ADM_00,2024-12-18T09:16:17+01:00,validation_status,,confirmé,Saisie référentiel 2025 (sport) : Finale Coupe d'Algérie 2025 (Stade 5 Juillet).
+AUD_00050,calendar_event,CAL_0097,CREATE,USR_ADM_00,2024-12-18T09:17:05+01:00,validation_status,,confirmé,Saisie référentiel 2025 (sport) : Match Éliminatoire Équipe Nationale d'Algérie (Stade Nelson Mandela).
+AUD_00051,calendar_event,CAL_0098,CREATE,USR_ADM_00,2024-12-18T09:19:29+01:00,validation_status,,confirmé,Saisie référentiel 2025 (sport) : Derby de l'Est Ligue 1 (Constantine — Sétif).
+AUD_00052,calendar_event,CAL_0103,CREATE,USR_ADM_00,2024-12-18T10:57:30+01:00,validation_status,,confirmé,Saisie référentiel 2025 (échéance administrative ou financière) : Échéance Vignette Automobile 2025 (Qassimatouka).
+AUD_00053,calendar_event,CAL_0104,CREATE,USR_ADM_00,2024-12-18T11:01:12+01:00,validation_status,,confirmé,Saisie référentiel 2025 (échéance administrative ou financière) : Échéance Déclarations Fiscales G50 & Cotisations CNAS T1 (2025).
+AUD_00054,calendar_event,CAL_0105,CREATE,USR_ADM_00,2024-12-18T11:05:30+01:00,validation_status,,confirmé,Saisie référentiel 2025 (échéance administrative ou financière) : Date Limite Cotisation Annuelle CASNOS 2025.
+AUD_00055,calendar_event,CAL_0106,CREATE,USR_ADM_00,2024-12-18T11:09:27+01:00,validation_status,,confirmé,Saisie référentiel 2025 (échéance administrative ou financière) : Clôture Budgétaire & Régularisations Fin d'Exercice 2025.
+AUD_00056,declared_event,DEC_0001,CREATE,USR_B01_U01,2025-02-02T13:45:45+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Paiement 1ère tranche programme logement AADL (vague 1).
+AUD_00057,declared_event,DEC_0001,UPDATE,USR_B01_ADM,2025-02-02T14:22:22+01:00,declared_impact,moyen,élevé,Impact révisé suite à la mise à jour du volume cible.
+AUD_00058,declared_event,DEC_0001,APPROVE,USR_ADM_00,2025-02-02T14:48:08+01:00,validation_status,en_attente,approuvé,Validation effectuée après contrôle du périmètre et des canaux.
+AUD_00059,declared_event,DEC_0028,CREATE,USR_B03_U01,2025-02-06T13:27:16+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Campagne rechargement mobile & factures Idoom.
+AUD_00060,declared_event,DEC_0028,APPROVE,USR_ADM_00,2025-02-06T14:24:09+01:00,validation_status,en_attente,approuvé,Événement approuvé pour prise en compte par la supervision.
+AUD_00061,calendar_event,CAL_0011,UPDATE,USR_ADM_00,2025-02-28T20:36:51+01:00,validation_status,estimé,confirmé,Date confirmée suite au communiqué de la Commission Nationale d'Observation du Croissant Lunaire.
+AUD_00062,declared_event,DEC_0037,CREATE,USR_B04_U01,2025-03-02T09:29:11+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Souscription Emprunt Obligataire Infrastructures.
+AUD_00063,declared_event,DEC_0037,APPROVE,USR_ADM_00,2025-03-03T08:40:49+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00064,calendar_event,CAL_0032,UPDATE,USR_ADM_00,2025-03-12T09:37:49+01:00,start_datetime,2025-03-20T07:00:00+01:00,2025-03-18T07:00:00+01:00,Avancement officiel des virements salariaux avant l'Aïd (note Trésor / ATCI).
+AUD_00065,calendar_event,CAL_0012,UPDATE,USR_ADM_00,2025-03-20T20:15:19+01:00,validation_status,estimé,confirmé,Confirmation officielle Nuit du Doute (Ministère des Affaires Religieuses).
+AUD_00066,calendar_event,CAL_0013,UPDATE,USR_ADM_00,2025-03-30T20:53:07+01:00,validation_status,estimé,confirmé,Passage en statut confirmé après annonce officielle de la date lunaire.
+AUD_00067,declared_event,DEC_0002,CREATE,USR_B01_U02,2025-04-06T11:29:03+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Campagne télépaiement factures Sonelgaz & SEAAL T1.
+AUD_00068,declared_event,DEC_0002,APPROVE,USR_ADM_00,2025-04-07T10:40:15+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00069,declared_event,DEC_0044,CREATE,USR_B05_U01,2025-04-09T12:32:28+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Animation paiement sans contact TPE centres commerciaux Alger & Oran.
+AUD_00070,declared_event,DEC_0044,UPDATE,USR_B05_ADM,2025-04-09T13:08:45+01:00,declared_impact,faible,moyen,Impact révisé suite à la mise à jour du volume cible.
+AUD_00071,declared_event,DEC_0044,APPROVE,USR_ADM_00,2025-04-10T09:36:46+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00072,declared_event,DEC_0015,CREATE,USR_B02_U01,2025-04-15T14:34:37+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Opération Livraison Gratuite 58 Wilayas — Paiement en ligne CIB.
+AUD_00073,declared_event,DEC_0015,APPROVE,USR_ADM_00,2025-04-16T11:11:09+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.
+AUD_00074,declared_event,DEC_0016,CREATE,USR_B02_ADM,2025-05-04T08:33:47+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Mise en service application mobile bancaire BNK_02.
+AUD_00075,declared_event,DEC_0016,APPROVE,USR_ADM_00,2025-05-04T09:17:22+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.
+AUD_00076,declared_event,DEC_0003,CREATE,USR_B01_ADM,2025-05-11T15:43:22+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Maintenance nocturne switch monétique & HSM BNK_01.
+AUD_00077,declared_event,DEC_0003,UPDATE,USR_B01_ADM,2025-05-11T16:09:08+01:00,declared_impact,moyen,élevé,Ajustement du niveau d'impact estimé après échange avec le métier.
+AUD_00078,declared_event,DEC_0003,APPROVE,USR_ADM_00,2025-05-11T16:42:47+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00079,calendar_event,CAL_0014,UPDATE,USR_ADM_00,2025-05-26T20:53:09+01:00,validation_status,estimé,confirmé,Confirmation officielle Nuit du Doute (Ministère des Affaires Religieuses).
+AUD_00080,declared_event,DEC_0038,CREATE,USR_B04_U02,2025-06-05T08:51:35+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Paiement échéance logements promotionnels publics LPP (ENPI).
+AUD_00081,declared_event,DEC_0038,UPDATE,USR_B04_ADM,2025-06-05T09:17:02+01:00,declared_impact,moyen,élevé,Réévaluation de l'impact attendu avant soumission finale.
+AUD_00082,declared_event,DEC_0038,APPROVE,USR_ADM_00,2025-06-05T09:28:54+01:00,validation_status,en_attente,approuvé,Validé suite à confirmation opérationnelle de la banque.
+AUD_00083,calendar_event,CAL_0015,UPDATE,USR_ADM_00,2025-06-05T20:47:21+01:00,validation_status,estimé,confirmé,Confirmation officielle Nuit du Doute (Ministère des Affaires Religieuses).
+AUD_00084,declared_event,DEC_0004,CREATE,USR_B01_U01,2025-06-15T10:52:22+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Souscription Bons du Trésor Assimilables Grand Public.
+AUD_00085,declared_event,DEC_0004,UPDATE,USR_B01_ADM,2025-06-15T12:15:09+01:00,declared_impact,faible,moyen,Réévaluation de l'impact attendu avant soumission finale.
+AUD_00086,declared_event,DEC_0004,APPROVE,USR_B01_ADM,2025-06-15T14:01:50+01:00,validation_status,en_attente,approuvé,Approuvé par l'administrateur banque (diffusion restreinte à l'établissement).
+AUD_00087,calendar_event,CAL_0016,UPDATE,USR_ADM_00,2025-06-25T20:53:42+01:00,validation_status,estimé,confirmé,Date confirmée suite au communiqué de la Commission Nationale d'Observation du Croissant Lunaire.
+AUD_00088,calendar_event,CAL_0017,UPDATE,USR_ADM_00,2025-07-05T21:11:16+01:00,validation_status,estimé,confirmé,Passage en statut confirmé après annonce officielle de la date lunaire.
+AUD_00089,declared_event,DEC_0017,CREATE,USR_B02_U02,2025-07-15T08:57:26+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Billetterie Festival d'Été & Concerts Alger.
+AUD_00090,declared_event,DEC_0017,UPDATE,USR_B02_U02,2025-07-15T09:55:21+01:00,start_datetime,2025-07-17T13:00:00+01:00,2025-07-17T14:00:00+01:00,Ajustement de la fenêtre horaire suite au retour du partenaire.
+AUD_00091,declared_event,DEC_0017,UPDATE,USR_B02_ADM,2025-07-15T10:02:05+01:00,declared_impact,faible,moyen,Impact révisé suite à la mise à jour du volume cible.
+AUD_00092,declared_event,DEC_0017,APPROVE,USR_ADM_00,2025-07-16T09:54:44+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.
+AUD_00093,declared_event,DEC_0029,CREATE,USR_B03_U02,2025-08-18T10:45:16+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Versement allocation spéciale de scolarité & bourses 2025.
+AUD_00094,declared_event,DEC_0029,APPROVE,USR_ADM_00,2025-08-18T12:04:00+01:00,validation_status,en_attente,approuvé,Validé suite à confirmation opérationnelle de la banque.
+AUD_00095,declared_event,DEC_0045,CREATE,USR_B05_ADM,2025-08-20T15:20:32+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Ouverture Portail Acquisition E-commerce BNK_05.
+AUD_00096,declared_event,DEC_0045,UPDATE,USR_B05_ADM,2025-08-20T15:40:22+01:00,declared_impact,moyen,élevé,Ajustement du niveau d'impact estimé après échange avec le métier.
+AUD_00097,declared_event,DEC_0045,APPROVE,USR_ADM_00,2025-08-20T16:01:19+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00098,declared_event,DEC_0005,CREATE,USR_B01_U02,2025-08-31T14:12:27+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Ouverture billetterie Tadkirati — Match Équipe Nationale (Stade Nelson Mandela).
+AUD_00099,declared_event,DEC_0005,APPROVE,USR_ADM_00,2025-09-01T09:24:06+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.
+AUD_00100,declared_event,DEC_0005,UPDATE,USR_B01_ADM,2025-09-02T03:05:06+01:00,start_datetime,2025-09-01T10:00:00+01:00,2025-09-02T10:00:00+01:00,Report opérationnel de +24h confirmé avant lancement.
+AUD_00101,calendar_event,CAL_0018,UPDATE,USR_ADM_00,2025-09-04T20:20:43+01:00,validation_status,estimé,confirmé,Date confirmée suite au communiqué de la Commission Nationale d'Observation du Croissant Lunaire.
+AUD_00102,declared_event,DEC_0018,CREATE,USR_B02_U01,2025-09-07T14:03:14+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Souscription Compte Épargne Digitale Jeunes Actifs.
+AUD_00103,declared_event,DEC_0018,UPDATE,USR_B02_U01,2025-09-07T14:20:46+01:00,start_datetime,2025-09-14T07:30:00+01:00,2025-09-14T08:30:00+01:00,Ajustement de la fenêtre horaire suite au retour du partenaire.
+AUD_00104,declared_event,DEC_0018,APPROVE,USR_B02_ADM,2025-09-07T16:14:21+01:00,validation_status,en_attente,approuvé,Approuvé par l'administrateur banque (diffusion restreinte à l'établissement).
+AUD_00105,declared_event,DEC_0039,CREATE,USR_B04_U01,2025-09-28T15:57:34+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Campagne télépaiement redevances portuaires & logistiques.
+AUD_00106,declared_event,DEC_0039,APPROVE,USR_B04_ADM,2025-09-28T17:34:56+01:00,validation_status,en_attente,approuvé,Validé en visibilité interne organisation_uniquement.
+AUD_00107,declared_event,DEC_0006,CREATE,USR_B01_U01,2025-10-08T09:33:39+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Opération TPE grande distribution partenaire (remise 5 %).
+AUD_00108,declared_event,DEC_0006,UPDATE,USR_B01_U01,2025-10-08T10:20:27+01:00,start_datetime,2025-10-16T08:00:00+01:00,2025-10-16T09:00:00+01:00,Ajustement de la fenêtre horaire suite au retour du partenaire.
+AUD_00109,declared_event,DEC_0006,APPROVE,USR_ADM_00,2025-10-09T08:47:05+01:00,validation_status,en_attente,approuvé,Validation effectuée après contrôle du périmètre et des canaux.
+AUD_00110,declared_event,DEC_0046,CREATE,USR_B05_U02,2025-10-28T11:17:02+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Billetterie Salon International du Livre d'Alger (SILA 2025).
+AUD_00111,declared_event,DEC_0030,CREATE,USR_B03_ADM,2025-10-28T11:43:16+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Maintenance logicielle parc GAB BNK_03.
+AUD_00112,declared_event,DEC_0030,APPROVE,USR_ADM_00,2025-10-28T11:58:25+01:00,validation_status,en_attente,approuvé,Validation effectuée après contrôle du périmètre et des canaux.
+AUD_00113,declared_event,DEC_0046,UPDATE,USR_B05_ADM,2025-10-28T12:38:37+01:00,declared_impact,faible,moyen,Réévaluation de l'impact attendu avant soumission finale.
+AUD_00114,declared_event,DEC_0046,APPROVE,USR_ADM_00,2025-10-29T08:50:47+01:00,validation_status,en_attente,approuvé,Validé suite à confirmation opérationnelle de la banque.
+AUD_00115,declared_event,DEC_0019,CREATE,USR_B02_U02,2025-11-09T14:17:54+01:00,validation_status,,en_attente,"Déclaration (soumis_validation) : Vente Flash Smartphones & Électroménager DZ (Condor, Iris, Samsung)."
+AUD_00116,declared_event,DEC_0019,APPROVE,USR_ADM_00,2025-11-10T09:15:20+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00117,declared_event,DEC_0007,CREATE,USR_B01_U02,2025-11-30T13:41:06+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Paiement 2ème tranche AADL (vague 2).
+AUD_00118,declared_event,DEC_0007,APPROVE,USR_ADM_00,2025-11-30T14:30:49+01:00,validation_status,en_attente,approuvé,Événement approuvé pour prise en compte par la supervision.
+AUD_00119,declared_event,DEC_0007,UPDATE,USR_B01_ADM,2025-12-01T07:14:49+01:00,start_datetime,2025-12-05T08:30:00+01:00,2025-12-07T08:30:00+01:00,Report opérationnel de +48h confirmé avant lancement.
+AUD_00120,calendar_event,CAL_0006,CREATE,USR_ADM_00,2025-12-10T13:27:47+01:00,validation_status,,confirmé,Saisie référentiel 2026 (jour férié national) : Jour de l'An 2026.
+AUD_00121,calendar_event,CAL_0007,CREATE,USR_ADM_00,2025-12-10T13:32:27+01:00,validation_status,,confirmé,Saisie référentiel 2026 (jour férié national) : Yennayer — Nouvel An Amazigh 2026.
+AUD_00122,calendar_event,CAL_0008,CREATE,USR_ADM_00,2025-12-10T13:34:22+01:00,validation_status,,confirmé,Saisie référentiel 2026 (jour férié national) : Fête Internationale du Travail 2026.
+AUD_00123,calendar_event,CAL_0009,CREATE,USR_ADM_00,2025-12-10T13:35:48+01:00,validation_status,,confirmé,Saisie référentiel 2026 (jour férié national) : Fête de l'Indépendance et de la Jeunesse 2026.
+AUD_00124,calendar_event,CAL_0010,CREATE,USR_ADM_00,2025-12-10T13:40:25+01:00,validation_status,,confirmé,Saisie référentiel 2026 (jour férié national) : Anniversaire du Déclenchement de la Révolution (1er Novembre 2026).
+AUD_00125,calendar_event,CAL_0020,CREATE,USR_ADM_00,2025-12-11T10:56:29+01:00,validation_status,,estimé,Saisie référentiel 2026 (fête religieuse) : Pré-Aïd el-Fitr 2026 (1447 H).
+AUD_00126,calendar_event,CAL_0021,CREATE,USR_ADM_00,2025-12-11T10:58:02+01:00,validation_status,,estimé,Saisie référentiel 2026 (fête religieuse) : Aïd el-Fitr 2026 (1447 H).
+AUD_00127,calendar_event,CAL_0022,CREATE,USR_ADM_00,2025-12-11T10:59:08+01:00,validation_status,,estimé,Saisie référentiel 2026 (fête religieuse) : Pré-Aïd el-Adha & Jour d'Arafat 2026 (1447 H).
+AUD_00128,calendar_event,CAL_0023,CREATE,USR_ADM_00,2025-12-11T11:02:11+01:00,validation_status,,estimé,Saisie référentiel 2026 (fête religieuse) : Aïd el-Adha 2026 (1447 H).
+AUD_00129,calendar_event,CAL_0024,CREATE,USR_ADM_00,2025-12-11T11:05:48+01:00,validation_status,,estimé,Saisie référentiel 2026 (fête religieuse) : Awal Mouharram 1448 H.
+AUD_00130,calendar_event,CAL_0025,CREATE,USR_ADM_00,2025-12-11T11:08:47+01:00,validation_status,,estimé,Saisie référentiel 2026 (fête religieuse) : Achoura 2026 (1448 H).
+AUD_00131,calendar_event,CAL_0026,CREATE,USR_ADM_00,2025-12-11T11:09:55+01:00,validation_status,,estimé,Saisie référentiel 2026 (fête religieuse) : Mawlid Ennabaoui Echarif 2026 (1448 H).
+AUD_00132,calendar_event,CAL_0019,CREATE,USR_ADM_00,2025-12-11T13:50:03+01:00,validation_status,,estimé,Saisie référentiel 2026 (Ramadan) : Mois sacré de Ramadan 2026 (1447 H).
+AUD_00133,calendar_event,CAL_0051,CREATE,USR_ADM_00,2025-12-14T09:39:07+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-01).
+AUD_00134,calendar_event,CAL_0052,CREATE,USR_ADM_00,2025-12-14T09:40:55+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-01).
+AUD_00135,calendar_event,CAL_0053,CREATE,USR_ADM_00,2025-12-14T09:45:01+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-02).
+AUD_00136,calendar_event,CAL_0054,CREATE,USR_ADM_00,2025-12-14T09:46:39+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-02).
+AUD_00137,calendar_event,CAL_0055,CREATE,USR_ADM_00,2025-12-14T09:50:37+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-03).
+AUD_00138,calendar_event,CAL_0056,CREATE,USR_ADM_00,2025-12-14T09:53:10+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-03) (paie anticipée avant l'Aïd).
+AUD_00139,calendar_event,CAL_0057,CREATE,USR_ADM_00,2025-12-14T09:57:00+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-04).
+AUD_00140,calendar_event,CAL_0058,CREATE,USR_ADM_00,2025-12-14T10:00:09+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-04).
+AUD_00141,calendar_event,CAL_0059,CREATE,USR_ADM_00,2025-12-14T10:04:41+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-05).
+AUD_00142,calendar_event,CAL_0060,CREATE,USR_ADM_00,2025-12-14T10:08:57+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-05) (paie anticipée avant l'Aïd).
+AUD_00143,calendar_event,CAL_0061,CREATE,USR_ADM_00,2025-12-14T10:11:17+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-06).
+AUD_00144,calendar_event,CAL_0062,CREATE,USR_ADM_00,2025-12-14T10:12:22+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-06).
+AUD_00145,calendar_event,CAL_0063,CREATE,USR_ADM_00,2025-12-14T10:14:32+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-07).
+AUD_00146,calendar_event,CAL_0064,CREATE,USR_ADM_00,2025-12-14T10:19:03+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-07).
+AUD_00147,calendar_event,CAL_0065,CREATE,USR_ADM_00,2025-12-14T10:21:26+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-08).
+AUD_00148,calendar_event,CAL_0066,CREATE,USR_ADM_00,2025-12-14T10:22:30+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-08).
+AUD_00149,calendar_event,CAL_0067,CREATE,USR_ADM_00,2025-12-14T10:25:51+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-09).
+AUD_00150,calendar_event,CAL_0068,CREATE,USR_ADM_00,2025-12-14T10:30:31+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-09).
+AUD_00151,calendar_event,CAL_0069,CREATE,USR_ADM_00,2025-12-14T10:34:47+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-10).
+AUD_00152,calendar_event,CAL_0070,CREATE,USR_ADM_00,2025-12-14T10:36:31+01:00,validation_status,,confirmé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-10).
+AUD_00153,calendar_event,CAL_0071,CREATE,USR_ADM_00,2025-12-14T10:39:01+01:00,validation_status,,estimé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-11).
+AUD_00154,calendar_event,CAL_0072,CREATE,USR_ADM_00,2025-12-14T10:41:51+01:00,validation_status,,estimé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-11).
+AUD_00155,calendar_event,CAL_0073,CREATE,USR_ADM_00,2025-12-14T10:43:29+01:00,validation_status,,estimé,Saisie référentiel 2026 (salaires/pensions/prestations) : Versement Pensions CNR & Retraites (2026-12).
+AUD_00156,calendar_event,CAL_0074,CREATE,USR_ADM_00,2025-12-14T10:45:12+01:00,validation_status,,estimé,Saisie référentiel 2026 (salaires/pensions/prestations) : Paie Fonction Publique & Secteur Public (2026-12).
+AUD_00157,calendar_event,CAL_0077,CREATE,USR_ADM_00,2025-12-15T13:55:07+01:00,validation_status,,confirmé,Saisie référentiel 2026 (rentrée scolaire) : Inscriptions Universitaires Nouveaux Bacheliers — PROGRES / ONOU 2026.
+AUD_00158,calendar_event,CAL_0078,CREATE,USR_ADM_00,2025-12-15T13:59:26+01:00,validation_status,,confirmé,Saisie référentiel 2026 (rentrée scolaire) : Rentrée Scolaire & Réinscriptions Universitaires 2026.
+AUD_00159,calendar_event,CAL_0091,CREATE,USR_ADM_00,2025-12-16T09:27:07+01:00,validation_status,,confirmé,Saisie référentiel 2026 (soldes et campagnes commerciales) : Soldes d'Hiver 2026.
+AUD_00160,calendar_event,CAL_0092,CREATE,USR_ADM_00,2025-12-16T09:29:59+01:00,validation_status,,confirmé,Saisie référentiel 2026 (soldes et campagnes commerciales) : Soldes d'Été 2026.
+AUD_00161,calendar_event,CAL_0094,CREATE,USR_ADM_00,2025-12-16T09:33:34+01:00,validation_status,,estimé,Saisie référentiel 2026 (soldes et campagnes commerciales) : Black Friday / Cyber Weekend 2026.
+AUD_00162,calendar_event,CAL_0084,CREATE,USR_ADM_00,2025-12-16T10:19:54+01:00,validation_status,,confirmé,Saisie référentiel 2026 (activité touristique) : Saison Estivale & Tourisme Littoral 2026.
+AUD_00163,calendar_event,CAL_0085,CREATE,USR_ADM_00,2025-12-16T10:21:05+01:00,validation_status,,confirmé,Saisie référentiel 2026 (activité touristique) : Foire Internationale d'Alger — FIA 2026 (SAFEX).
+AUD_00164,calendar_event,CAL_0086,CREATE,USR_ADM_00,2025-12-16T10:25:33+01:00,validation_status,,estimé,Saisie référentiel 2026 (activité touristique) : Salon International du Livre d'Alger — SILA 2026 (SAFEX).
+AUD_00165,calendar_event,CAL_0087,CREATE,USR_ADM_00,2025-12-16T10:30:02+01:00,validation_status,,confirmé,Saisie référentiel 2026 (activité touristique) : Salon Commercial & Automnal d'Oran 2026 (CCO).
+AUD_00166,calendar_event,CAL_0088,CREATE,USR_ADM_00,2025-12-16T10:33:09+01:00,validation_status,,estimé,Saisie référentiel 2026 (activité touristique) : Foire de la Production Algérienne — FPA 2026 & Tourisme Saharien.
+AUD_00167,calendar_event,CAL_0099,CREATE,USR_ADM_00,2025-12-17T12:30:40+01:00,validation_status,,confirmé,Saisie référentiel 2026 (sport) : Match Amical International Équipe Nationale d'Algérie.
+AUD_00168,calendar_event,CAL_0100,CREATE,USR_ADM_00,2025-12-17T12:34:39+01:00,validation_status,,confirmé,Saisie référentiel 2026 (sport) : Finale Coupe d'Algérie 2026.
+AUD_00169,calendar_event,CAL_0101,CREATE,USR_ADM_00,2025-12-17T12:36:54+01:00,validation_status,,confirmé,Saisie référentiel 2026 (sport) : Match International Équipe Nationale (Stade Miloud Hadefi Oran).
+AUD_00170,calendar_event,CAL_0102,CREATE,USR_ADM_00,2025-12-17T12:41:00+01:00,validation_status,,confirmé,Saisie référentiel 2026 (sport) : Match Officiel Équipe Nationale d'Algérie — Fenêtre FIFA Nov. 2026.
+AUD_00171,calendar_event,CAL_0107,CREATE,USR_ADM_00,2025-12-17T14:32:03+01:00,validation_status,,confirmé,Saisie référentiel 2026 (échéance administrative ou financière) : Échéance Vignette Automobile 2026 (Qassimatouka).
+AUD_00172,calendar_event,CAL_0108,CREATE,USR_ADM_00,2025-12-17T14:34:43+01:00,validation_status,,confirmé,Saisie référentiel 2026 (échéance administrative ou financière) : Échéance Déclarations Fiscales G50 & Cotisations CNAS T1 (2026).
+AUD_00173,calendar_event,CAL_0109,CREATE,USR_ADM_00,2025-12-17T14:36:04+01:00,validation_status,,confirmé,Saisie référentiel 2026 (échéance administrative ou financière) : Date Limite Cotisation Annuelle CASNOS 2026.
+AUD_00174,calendar_event,CAL_0110,CREATE,USR_ADM_00,2025-12-17T14:40:25+01:00,validation_status,,proposé,Saisie référentiel 2026 (échéance administrative ou financière) : Clôture Budgétaire & Régularisations Fin d'Exercice 2026.
+AUD_00175,declared_event,DEC_0020,CREATE,USR_B02_U01,2026-01-04T12:30:46+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Campagne règlement factures Énergie & Eau in-app.
+AUD_00176,declared_event,DEC_0020,APPROVE,USR_ADM_00,2026-01-05T09:28:24+01:00,validation_status,en_attente,approuvé,Validé suite à confirmation opérationnelle de la banque.
+AUD_00177,declared_event,DEC_0040,CREATE,USR_B04_ADM,2026-01-11T12:35:18+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Maintenance serveur monétique régional BNK_04.
+AUD_00178,declared_event,DEC_0040,APPROVE,USR_ADM_00,2026-01-11T12:53:30+01:00,validation_status,en_attente,approuvé,Validation effectuée après contrôle du périmètre et des canaux.
+AUD_00179,declared_event,DEC_0008,CREATE,USR_B01_U01,2026-01-12T14:26:47+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Campagne Assurance Auto & Habitation en ligne.
+AUD_00180,declared_event,DEC_0008,REJECT,USR_ADM_00,2026-01-13T12:03:11+01:00,validation_status,en_attente,rejeté,Doublon de saisie avec une fiche existante ; campagne reportée par le partenaire assureur.
+AUD_00181,declared_event,DEC_0031,CREATE,USR_B03_U01,2026-01-19T11:52:08+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Mise en service paiement amendes forfaitaires via Mobile.
+AUD_00182,declared_event,DEC_0031,UPDATE,USR_B03_ADM,2026-01-19T13:24:20+01:00,declared_impact,moyen,faible,Ajustement du niveau d'impact estimé après échange avec le métier.
+AUD_00183,declared_event,DEC_0031,APPROVE,USR_ADM_00,2026-01-20T08:42:48+01:00,validation_status,en_attente,approuvé,Validé suite à confirmation opérationnelle de la banque.
+AUD_00184,declared_event,DEC_0021,CREATE,USR_B02_ADM,2026-02-01T11:47:19+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Migration serveur ACS 3D-Secure v2.2.
+AUD_00185,declared_event,DEC_0021,APPROVE,USR_ADM_00,2026-02-01T12:18:40+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.
+AUD_00186,calendar_event,CAL_0019,UPDATE,USR_ADM_00,2026-02-18T20:22:18+01:00,validation_status,estimé,confirmé,Date confirmée suite au communiqué de la Commission Nationale d'Observation du Croissant Lunaire.
+AUD_00187,calendar_event,CAL_0056,UPDATE,USR_ADM_00,2026-03-09T10:20:31+01:00,start_datetime,2026-03-20T07:00:00+01:00,2026-03-15T07:00:00+01:00,Avancement officiel des virements salariaux avant l'Aïd (note Trésor / ATCI).
+AUD_00188,calendar_event,CAL_0020,UPDATE,USR_ADM_00,2026-03-09T20:54:26+01:00,validation_status,estimé,confirmé,Date confirmée suite au communiqué de la Commission Nationale d'Observation du Croissant Lunaire.
+AUD_00189,calendar_event,CAL_0021,UPDATE,USR_ADM_00,2026-03-19T20:26:10+01:00,validation_status,estimé,confirmé,Passage en statut confirmé après annonce officielle de la date lunaire.
+AUD_00190,declared_event,DEC_0009,CREATE,USR_B01_ADM,2026-03-29T15:18:14+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Activation paiement mobile QR Code interopérable DZMobPay.
+AUD_00191,declared_event,DEC_0009,UPDATE,USR_B01_ADM,2026-03-29T15:40:25+01:00,declared_impact,moyen,faible,Impact révisé suite à la mise à jour du volume cible.
+AUD_00192,declared_event,DEC_0009,APPROVE,USR_ADM_00,2026-03-30T10:29:50+01:00,validation_status,en_attente,approuvé,Événement approuvé pour prise en compte par la supervision.
+AUD_00193,declared_event,DEC_0047,CREATE,USR_B05_U01,2026-04-01T12:09:18+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Offre Commande Repas & Courses en ligne — Paiement CIB sans frais.
+AUD_00194,declared_event,DEC_0047,UPDATE,USR_B05_U01,2026-04-01T12:57:05+01:00,start_datetime,2026-04-09T17:00:00+01:00,2026-04-09T18:00:00+01:00,Ajustement de la fenêtre horaire suite au retour du partenaire.
+AUD_00195,declared_event,DEC_0047,APPROVE,USR_B05_ADM,2026-04-01T14:26:38+01:00,validation_status,en_attente,approuvé,Approuvé par l'administrateur banque (diffusion restreinte à l'établissement).
+AUD_00196,declared_event,DEC_0041,CREATE,USR_B04_U02,2026-04-26T15:25:28+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Promotion TPE réseau équipementiers & pièces auto.
+AUD_00197,declared_event,DEC_0041,UPDATE,USR_B04_ADM,2026-04-26T16:14:22+01:00,declared_impact,faible,moyen,Ajustement du niveau d'impact estimé après échange avec le métier.
+AUD_00198,declared_event,DEC_0010,CREATE,USR_B01_U02,2026-04-27T09:48:12+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Campagne régularisation factures entreprises B2B.
+AUD_00199,declared_event,DEC_0010,UPDATE,USR_B01_ADM,2026-04-27T10:32:35+01:00,declared_impact,moyen,faible,Impact révisé suite à la mise à jour du volume cible.
+AUD_00200,declared_event,DEC_0041,APPROVE,USR_ADM_00,2026-04-27T10:40:12+01:00,validation_status,en_attente,approuvé,Validé suite à confirmation opérationnelle de la banque.
+AUD_00201,declared_event,DEC_0010,APPROVE,USR_ADM_00,2026-04-28T10:45:17+01:00,validation_status,en_attente,approuvé,Validation effectuée après contrôle du périmètre et des canaux.
+AUD_00202,declared_event,DEC_0032,CREATE,USR_B03_U02,2026-05-03T10:47:34+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Campagne règlement factures Sonelgaz T2.
+AUD_00203,declared_event,DEC_0032,APPROVE,USR_ADM_00,2026-05-03T11:28:47+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00204,calendar_event,CAL_0060,UPDATE,USR_ADM_00,2026-05-11T13:35:17+01:00,start_datetime,2026-05-20T07:00:00+01:00,2026-05-17T07:00:00+01:00,Avancement officiel des virements salariaux avant l'Aïd (note Trésor / ATCI).
+AUD_00205,calendar_event,CAL_0022,UPDATE,USR_ADM_00,2026-05-16T20:27:30+01:00,validation_status,estimé,confirmé,Passage en statut confirmé après annonce officielle de la date lunaire.
+AUD_00206,calendar_event,CAL_0023,UPDATE,USR_ADM_00,2026-05-26T20:32:13+01:00,validation_status,estimé,confirmé,Date confirmée suite au communiqué de la Commission Nationale d'Observation du Croissant Lunaire.
+AUD_00207,declared_event,DEC_0048,CREATE,USR_B05_U02,2026-06-07T08:39:39+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Campagne règlement cotisations mutuelles & santé.
+AUD_00208,declared_event,DEC_0048,APPROVE,USR_ADM_00,2026-06-08T08:39:58+01:00,validation_status,en_attente,approuvé,Validé suite à confirmation opérationnelle de la banque.
+AUD_00209,declared_event,DEC_0022,CREATE,USR_B02_U02,2026-06-09T08:50:06+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Billetterie coupe-file Foire Internationale d'Alger (FIA).
+AUD_00210,declared_event,DEC_0022,UPDATE,USR_B02_U02,2026-06-09T09:29:43+01:00,start_datetime,2026-06-18T08:00:00+01:00,2026-06-18T09:00:00+01:00,Précision de l'horaire d'ouverture technique avec l'équipe exploitation.
+AUD_00211,declared_event,DEC_0022,APPROVE,USR_ADM_00,2026-06-10T09:42:45+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00212,calendar_event,CAL_0024,UPDATE,USR_ADM_00,2026-06-15T20:43:42+01:00,validation_status,estimé,confirmé,Date confirmée suite au communiqué de la Commission Nationale d'Observation du Croissant Lunaire.
+AUD_00213,declared_event,DEC_0023,CREATE,USR_B02_U01,2026-06-18T09:52:30+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Offre Été Billetterie & Hôtels Littoral en ligne.
+AUD_00214,declared_event,DEC_0023,REJECT,USR_ADM_00,2026-06-21T12:44:42+01:00,validation_status,en_attente,rejeté,Convention commerciale partenaire non finalisée avant la date limite de validation.
+AUD_00215,calendar_event,CAL_0025,UPDATE,USR_ADM_00,2026-06-24T20:54:07+01:00,validation_status,estimé,confirmé,Confirmation officielle Nuit du Doute (Ministère des Affaires Religieuses).
+AUD_00216,declared_event,DEC_0011,CREATE,USR_B01_U01,2026-07-05T14:39:28+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Campagne règlement abonnements Idoom Fibre (120–240 Mbps) & 4G LTE.
+AUD_00217,declared_event,DEC_0011,APPROVE,USR_B01_ADM,2026-07-05T17:39:46+01:00,validation_status,en_attente,approuvé,Validé en visibilité interne organisation_uniquement.
+AUD_00218,declared_event,DEC_0033,CREATE,USR_B03_U01,2026-07-20T11:49:02+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Opération Livraison Gratuite 58 Wilayas — Paiement Edahabia.
+AUD_00219,declared_event,DEC_0033,REJECT,USR_ADM_00,2026-07-21T10:27:31+01:00,validation_status,en_attente,rejeté,Dossier justificatif incomplet : liste des web-marchands participants non transmise.
+AUD_00220,declared_event,DEC_0049,CREATE,USR_B05_U01,2026-07-26T13:42:55+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Souscription Carte Prépayée Voyages Été.
+AUD_00221,declared_event,DEC_0049,UPDATE,USR_B05_U01,2026-07-26T14:31:26+01:00,start_datetime,2026-08-02T07:00:00+01:00,2026-08-02T08:00:00+01:00,Ajustement de la fenêtre horaire suite au retour du partenaire.
+AUD_00222,declared_event,DEC_0049,UPDATE,USR_B05_ADM,2026-07-26T15:05:22+01:00,declared_impact,moyen,élevé,Ajustement du niveau d'impact estimé après échange avec le métier.
+AUD_00223,declared_event,DEC_0049,REJECT,USR_ADM_00,2026-07-27T13:04:16+01:00,validation_status,en_attente,rejeté,Rupture temporaire sur le stock de supports plastiques ; campagne reportée par la banque.
+AUD_00224,declared_event,DEC_0024,CREATE,USR_B02_U02,2026-08-02T11:40:29+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Souscription Assurance Voyage Été en ligne.
+AUD_00225,declared_event,DEC_0024,APPROVE,USR_B02_ADM,2026-08-02T13:05:42+01:00,validation_status,en_attente,approuvé,Approuvé par l'administrateur banque (diffusion restreinte à l'établissement).
+AUD_00226,declared_event,DEC_0034,CREATE,USR_B03_U02,2026-08-17T13:39:26+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Versement allocation rentrée & bourses universitaires 2026.
+AUD_00227,declared_event,DEC_0034,APPROVE,USR_ADM_00,2026-08-17T14:29:02+01:00,validation_status,en_attente,approuvé,Événement approuvé pour prise en compte par la supervision.
+AUD_00228,calendar_event,CAL_0026,UPDATE,USR_ADM_00,2026-08-24T20:35:30+01:00,validation_status,estimé,confirmé,Confirmation officielle Nuit du Doute (Ministère des Affaires Religieuses).
+AUD_00229,declared_event,DEC_0042,CREATE,USR_B04_U01,2026-09-03T08:41:16+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Paiement tranche automne LPP 2026.
+AUD_00230,declared_event,DEC_0042,APPROVE,USR_ADM_00,2026-09-03T09:33:45+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00231,declared_event,DEC_0012,CREATE,USR_B01_U02,2026-09-20T14:33:27+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Paiement 3ème tranche AADL (vague 3).
+AUD_00232,declared_event,DEC_0012,APPROVE,USR_ADM_00,2026-09-21T15:01:00+01:00,validation_status,en_attente,approuvé,Validation effectuée après contrôle du périmètre et des canaux.
+AUD_00233,declared_event,DEC_0025,CREATE,USR_B02_U01,2026-09-27T11:15:18+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Lancement Paiement Instantané P2M par Alias Mobile (DZMobPay).
+AUD_00234,declared_event,DEC_0025,APPROVE,USR_ADM_00,2026-09-27T12:20:54+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.
+AUD_00235,declared_event,DEC_0035,CREATE,USR_B03_U01,2026-10-04T09:34:06+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Bonus rechargement mobile opérateurs week-end.
+AUD_00236,declared_event,DEC_0035,APPROVE,USR_B03_ADM,2026-10-04T11:25:42+01:00,validation_status,en_attente,approuvé,Approuvé par l'administrateur banque (diffusion restreinte à l'établissement).
+AUD_00237,declared_event,DEC_0013,CREATE,USR_B01_ADM,2026-10-14T08:28:15+01:00,validation_status,,en_attente,Déclaration (publié_immédiatement) : Maintenance planifiée frontal d'autorisation CIB BNK_01.
+AUD_00238,declared_event,DEC_0013,APPROVE,USR_ADM_00,2026-10-14T08:58:53+01:00,validation_status,en_attente,approuvé,Événement approuvé pour prise en compte par la supervision.
+AUD_00239,declared_event,DEC_0043,CREATE,USR_B04_U02,2026-10-29T11:54:10+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Campagne assurance agricole automne en ligne.
+AUD_00240,declared_event,DEC_0043,UPDATE,USR_B04_U02,2026-10-29T12:41:50+01:00,start_datetime,2026-11-05T07:00:00+01:00,2026-11-05T08:00:00+01:00,Ajustement de la fenêtre horaire suite au retour du partenaire.
+AUD_00241,declared_event,DEC_0014,CREATE,USR_B01_U01,2026-11-03T13:28:50+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Ouverture paiement électronique 1ère tranche programme AADL 3.
+AUD_00242,declared_event,DEC_0014,APPROVE,USR_ADM_00,2026-11-04T13:46:58+01:00,validation_status,en_attente,approuvé,Événement approuvé pour prise en compte par la supervision.
+AUD_00243,declared_event,DEC_0026,CREATE,USR_B02_U01,2026-11-09T12:22:56+01:00,validation_status,,en_attente,Déclaration (organisation_uniquement) : Offre Vols Domestiques & Omra en ligne — Porteurs CIB BNK_02.
+AUD_00244,declared_event,DEC_0026,APPROVE,USR_B02_ADM,2026-11-09T15:14:18+01:00,validation_status,en_attente,approuvé,Approuvé par l'administrateur banque (diffusion restreinte à l'établissement).
+AUD_00245,declared_event,DEC_0027,CREATE,USR_B02_U02,2026-11-11T08:37:56+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Billetterie officielle Supercoupe d'Algérie en ligne.
+AUD_00246,declared_event,DEC_0027,UPDATE,USR_B02_ADM,2026-11-11T09:05:37+01:00,declared_impact,moyen,élevé,Ajustement du niveau d'impact estimé après échange avec le métier.
+AUD_00247,declared_event,DEC_0027,APPROVE,USR_ADM_00,2026-11-11T13:35:25+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.
+AUD_00248,declared_event,DEC_0027,UPDATE,USR_B02_ADM,2026-11-12T05:10:25+01:00,start_datetime,2026-11-17T10:00:00+01:00,2026-11-18T10:00:00+01:00,Report opérationnel de +24h confirmé avant lancement.
+AUD_00249,declared_event,DEC_0036,CREATE,USR_B03_ADM,2026-11-16T08:44:25+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Ouverture télépaiement mobile Timbres Fiscaux & Passeports.
+AUD_00250,declared_event,DEC_0036,UPDATE,USR_B03_ADM,2026-11-16T10:15:43+01:00,declared_impact,faible,moyen,Réévaluation de l'impact attendu avant soumission finale.
+AUD_00251,declared_event,DEC_0036,APPROVE,USR_ADM_00,2026-11-16T12:11:32+01:00,validation_status,en_attente,approuvé,Fiche vérifiée et intégrée au calendrier de prévision.
+AUD_00252,declared_event,DEC_0050,CREATE,USR_B05_U02,2026-11-19T08:36:54+01:00,validation_status,,en_attente,Déclaration (soumis_validation) : Vente Flash High-Tech Black Friday Partenaires BNK_05.
+AUD_00253,declared_event,DEC_0050,APPROVE,USR_ADM_00,2026-11-19T13:48:10+01:00,validation_status,en_attente,approuvé,Cohérence dates/canaux vérifiée ; fiche validée.

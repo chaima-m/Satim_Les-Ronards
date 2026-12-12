@@ -1,0 +1,27 @@
+{
+  "stage": "evaluated",
+  "variant": "ordinary",
+  "last_observation_in_snapshot": "2026-10-31 23:00:00",
+  "horizons": [
+    1,
+    24,
+    168,
+    720
+  ],
+  "blend_weights": [
+    0.9,
+    0.9,
+    1.0,
+    0.9
+  ],
+  "default_rise_percent": 30.0,
+  "rise_by_bank": {},
+  "absolute_threshold_by_bank": {},
+  "python": "3.13.18",
+  "packages": {
+    "catboost": "1.2.10",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "cloudpickle": "3.1.3"
+  }
+}

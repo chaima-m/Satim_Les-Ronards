@@ -1,0 +1,17 @@
+user_id,role,bank_id,full_name,email,created_at
+USR_ADM_00,administrateur_central,,Centre de Supervision Nationale — Opérateur Switch,supervision.centrale@switch-dz.org,2024-11-18T08:45:38+01:00
+USR_B01_ADM,administrateur_banque,BNK_01,Direction Monétique — BNK_01,monetique.admin@bnk01.dz,2024-11-24T11:26:50+01:00
+USR_B01_U01,utilisateur_banque,BNK_01,Exploitation Switch — BNK_01,switch.ops@bnk01.dz,2024-12-01T09:41:12+01:00
+USR_B01_U02,utilisateur_banque,BNK_01,Pilotage Canaux Digitaux — BNK_01,pilotage.digital@bnk01.dz,2024-12-03T09:31:57+01:00
+USR_B02_ADM,administrateur_banque,BNK_02,Responsable Paiements — BNK_02,paiements.admin@bnk02.dz,2024-11-26T13:44:42+01:00
+USR_B02_U01,utilisateur_banque,BNK_02,Cellule E-Banking — BNK_02,ebanking.ops@bnk02.dz,2024-12-02T14:30:08+01:00
+USR_B02_U02,utilisateur_banque,BNK_02,Supervision Acquisition — BNK_02,acquiring.ops@bnk02.dz,2024-12-05T14:27:30+01:00
+USR_B03_ADM,administrateur_banque,BNK_03,Direction Monétique Postale — BNK_03,monetique.admin@bnk03.dz,2024-11-25T10:12:54+01:00
+USR_B03_U01,utilisateur_banque,BNK_03,Exploitation Parc GAB — BNK_03,gab.supervision@bnk03.dz,2024-12-04T14:38:24+01:00
+USR_B03_U02,utilisateur_banque,BNK_03,Service Paiement Mobile — BNK_03,mobile.ops@bnk03.dz,2024-12-08T14:32:26+01:00
+USR_B04_ADM,administrateur_banque,BNK_04,Département Cartes & Flux — BNK_04,cartes.admin@bnk04.dz,2024-11-28T11:14:06+01:00
+USR_B04_U01,utilisateur_banque,BNK_04,Exploitation Monétique — BNK_04,exploitation.monetique@bnk04.dz,2024-12-09T12:51:04+01:00
+USR_B04_U02,utilisateur_banque,BNK_04,Support Réseau Agences — BNK_04,reseau.flux@bnk04.dz,2024-12-11T15:48:17+01:00
+USR_B05_ADM,administrateur_banque,BNK_05,Pilotage Monétique — BNK_05,monetique.admin@bnk05.dz,2024-12-01T12:11:44+01:00
+USR_B05_U01,utilisateur_banque,BNK_05,Opérations Cartes CIB — BNK_05,cib.ops@bnk05.dz,2024-12-10T13:21:04+01:00
+USR_B05_U02,utilisateur_banque,BNK_05,Animation Marchands — BNK_05,marchands.ops@bnk05.dz,2024-12-12T15:26:52+01:00

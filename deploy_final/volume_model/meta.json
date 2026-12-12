@@ -1,0 +1,235 @@
+{
+  "T0": "2025-01-01 00:00:00",
+  "series": [
+    {
+      "bank_id": "BNK_01",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_01",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_02",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_03",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_04",
+      "channel": "TPE"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "ECOMMERCE"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "GAB"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "GUICHET"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "MOBILE"
+    },
+    {
+      "bank_id": "BNK_05",
+      "channel": "TPE"
+    }
+  ],
+  "banks": [
+    "BNK_01",
+    "BNK_02",
+    "BNK_03",
+    "BNK_04",
+    "BNK_05"
+  ],
+  "regions": {
+    "BNK_01": [
+      "centre",
+      "est",
+      "ouest"
+    ],
+    "BNK_02": [
+      "centre",
+      "ouest"
+    ],
+    "BNK_03": [
+      "centre",
+      "est",
+      "ouest",
+      "sud"
+    ],
+    "BNK_04": [
+      "centre",
+      "est",
+      "ouest"
+    ],
+    "BNK_05": [
+      "centre",
+      "ouest"
+    ]
+  },
+  "capacity": {
+    "BNK_01": 18200.0,
+    "BNK_02": 24500.0,
+    "BNK_03": 44500.0,
+    "BNK_04": 13200.0,
+    "BNK_05": 13500.0
+  },
+  "categories": [
+    "activite_touristique",
+    "billetterie_en_ligne",
+    "campagne_de_factures",
+    "campagne_de_souscription",
+    "echeance_administrative_ou_financiere",
+    "fete_religieuse",
+    "jour_ferie_national",
+    "maintenance_ou_incident_planifie",
+    "mise_en_service_d_un_service_numerique",
+    "promotion_commercant",
+    "ramadan",
+    "rentree_scolaire",
+    "salaires_pensions_prestations",
+    "soldes_et_campagnes_commerciales",
+    "sport",
+    "tranche_aadl"
+  ],
+  "effects": {
+    "jour_ferie_national|ECOMMERCE": 0.18471471108557358,
+    "*|ECOMMERCE": 0.09940622659875853,
+    "jour_ferie_national|GAB": -0.07510549633969224,
+    "*|GAB": 0.05920310608572829,
+    "jour_ferie_national|GUICHET": 0.0,
+    "*|GUICHET": 0.0,
+    "jour_ferie_national|MOBILE": 0.06970307824708669,
+    "*|MOBILE": 0.10069748468437457,
+    "jour_ferie_national|TPE": 0.16744729146913678,
+    "*|TPE": 0.12017577340433484,
+    "ramadan|ECOMMERCE": 0.05177826537609377,
+    "ramadan|GAB": 0.13275636156696807,
+    "ramadan|GUICHET": 0.0,
+    "ramadan|MOBILE": 0.08514945892701062,
+    "ramadan|TPE": 0.0893078298643647,
+    "fete_religieuse|ECOMMERCE": -0.16948530296605857,
+    "fete_religieuse|GAB": -0.04109407235131685,
+    "fete_religieuse|MOBILE": 0.07404458950518489,
+    "fete_religieuse|TPE": 0.17509584715447638,
+    "fete_religieuse|GUICHET": 0.0,
+    "salaires_pensions_prestations|GAB": 0.03449239039357575,
+    "salaires_pensions_prestations|GUICHET": 0.0,
+    "salaires_pensions_prestations|MOBILE": 0.0399496531256889,
+    "salaires_pensions_prestations|ECOMMERCE": 0.13192617451746036,
+    "salaires_pensions_prestations|TPE": 0.10386824203935154,
+    "rentree_scolaire|MOBILE": 0.18772961159972262,
+    "rentree_scolaire|GAB": 0.03829144294332686,
+    "activite_touristique|ECOMMERCE": 0.03456687042550792,
+    "activite_touristique|GAB": 0.08908344081694482,
+    "activite_touristique|TPE": 0.10572855582161743,
+    "activite_touristique|MOBILE": 0.09639481012663557,
+    "soldes_et_campagnes_commerciales|ECOMMERCE": 0.1488658831605165,
+    "soldes_et_campagnes_commerciales|TPE": 0.17586385871036858,
+    "soldes_et_campagnes_commerciales|GAB": 0.17645877586564832,
+    "soldes_et_campagnes_commerciales|MOBILE": 0.55116140916053,
+    "sport|ECOMMERCE": -0.37387373816797936,
+    "sport|GAB": -0.26993758571941023,
+    "sport|MOBILE": -0.13765795920679996,
+    "sport|TPE": 0.11603449147811713,
+    "echeance_administrative_ou_financiere|ECOMMERCE": 0.16065655992875905,
+    "echeance_administrative_ou_financiere|GUICHET": 0.0,
+    "echeance_administrative_ou_financiere|MOBILE": 0.14712490811882592,
+    "tranche_aadl|GUICHET": 0.0,
+    "tranche_aadl|MOBILE": 0.3601133083354507,
+    "campagne_de_factures|ECOMMERCE": 0.18047219083624608,
+    "campagne_de_factures|GAB": 0.016168643991516504,
+    "campagne_de_factures|MOBILE": 0.1332043452325285,
+    "campagne_de_factures|TPE": -0.040544395172420956,
+    "maintenance_ou_incident_planifie|ECOMMERCE": -0.42345957159317754,
+    "maintenance_ou_incident_planifie|MOBILE": -0.33395542742630224,
+    "promotion_commercant|MOBILE": -0.06287717340009298,
+    "promotion_commercant|TPE": -0.04665955025058005,
+    "mise_en_service_d_un_service_numerique|ECOMMERCE": 0.04759897445043114,
+    "mise_en_service_d_un_service_numerique|MOBILE": 0.4136601468893864,
+    "mise_en_service_d_un_service_numerique|TPE": 0.19079975282582215,
+    "campagne_de_factures|GUICHET": 0.0,
+    "promotion_commercant|ECOMMERCE": 0.21443889152886278,
+    "promotion_commercant|GAB": 0.03487922436798564
+  },
+  "picks": {
+    "0": "catboost",
+    "1": "catboost",
+    "2": "catboost",
+    "3": "catboost"
+  },
+  "tau": {
+    "0": 0.35,
+    "1": 0.35,
+    "2": 0.35,
+    "3": 0.35
+  }
+}

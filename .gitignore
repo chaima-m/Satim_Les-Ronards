@@ -1,0 +1,47 @@
+# Secrets and local configuration
+**/.env
+**/.env.*
+!**/.env.example
+**/.dev.vars
+
+# Dependencies, caches, and generated builds
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.gradle/
+**/build/
+**/dist/
+**/.output/
+**/.wrangler/
+**/.nitro/
+**/coverage/
+**/*.tsbuildinfo
+**/*.log
+**/.DS_Store
+**/local.properties
+
+# Capacitor's web build is regenerated from app-builder-main/src.
+/app-builder-main/android-web/
+
+# Local databases and generated data
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite3
+**/data/*.pkl
+
+# Keep only the dataset mounted by the backend compose file.
+/student_pack_devFest/
+
+# Documents and exploratory notebook are not needed to build the platform.
+*.pdf
+*.ipynb
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+data/*.db*
+data/*.pkl
+.DS_Store

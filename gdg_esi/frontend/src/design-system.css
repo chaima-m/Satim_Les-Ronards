@@ -1,0 +1,122 @@
+/* Final shared polish layer. Keep route-specific behavior in components. */
+:root {
+  --surface-radius: 12px;
+  --surface-border: #e5e8ed;
+  --surface-shadow: 0 4px 18px rgba(22, 30, 43, .045);
+  --surface-shadow-hover: 0 10px 26px rgba(22, 30, 43, .085);
+  --dialog-shadow: 0 22px 70px rgba(18, 22, 30, .22);
+}
+
+html[data-theme="dark"] {
+  --surface-border: #343a45;
+  --surface-shadow: 0 5px 22px rgba(0, 0, 0, .2);
+  --surface-shadow-hover: 0 11px 28px rgba(0, 0, 0, .32);
+  --dialog-shadow: 0 22px 72px rgba(0, 0, 0, .55);
+}
+
+body { font-family: Inter, "Plus Jakarta Sans", system-ui, sans-serif; line-height: 1.55; }
+.page-wrap { max-width: 1660px; padding: 28px 32px 48px; }
+.page-content { gap: 20px; }
+.page-heading { align-items: center; }
+.page-heading h1 { font-size: clamp(29px, 2.3vw, 34px); line-height: 1.2; }
+.page-heading p, .panel-subtitle { max-width: 760px; line-height: 1.6; }
+.section-eyebrow, .page-kicker { letter-spacing: .12em; }
+
+.panel, .kpi-card, .forecast-summary {
+  border: 1px solid var(--surface-border);
+  border-radius: var(--surface-radius);
+  box-shadow: var(--surface-shadow);
+}
+.panel, .forecast-panel { padding: 21px 22px; }
+.panel:hover, .kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--surface-shadow-hover);
+}
+.kpi-card { min-height: 132px; padding: 17px 18px 15px; }
+.kpi-value-row > b { font-size: clamp(27px, 2vw, 32px); }
+.kpi-top { font-weight: 500; }
+.dashboard-lower-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.dashboard-lower-grid .bank-panel { grid-column: 1 / -1; }
+.panel-header { gap: 18px; }
+.chart-legend { row-gap: 10px; }
+.chart-foot { line-height: 1.5; }
+
+.data-table th { font-size: 11px; letter-spacing: .07em; }
+.data-table td { font-size: 14px; line-height: 1.5; }
+.data-table td b { font-size: 14px; font-weight: 600; }
+.data-table td small { font-size: 12px; }
+.table-scroll { border-radius: 8px; }
+.field-label { font-weight: 600; }
+.plain-input, .role-select, .search-box, .select-button, .bank-select { border-color: var(--surface-border); }
+
+.primary-button, .outline-button, .demo-button { border-radius: 8px; }
+.primary-button { box-shadow: 0 2px 6px rgba(200, 16, 46, .15); }
+.primary-button:hover { box-shadow: 0 5px 13px rgba(200, 16, 46, .2); }
+.modal-card { border-radius: 14px; box-shadow: var(--dialog-shadow); }
+.profile-popover, .notice-popover { border-radius: 11px; box-shadow: var(--dialog-shadow); }
+.notice-popover { width: min(390px, calc(100vw - 24px)); max-height: min(70vh, 560px); overflow-y: auto; }
+.notice-popover .notification-item { width: 100%; display: flex; flex-direction: column; gap: 4px; border: 1px solid var(--surface-border); }
+.notice-popover .notification-item.unread { border-left: 3px solid #c8102e; }
+.notice-popover .notification-item strong { font-size: 11px; }
+.notice-popover .notification-item span { line-height: 1.45; }
+.notice-popover .notification-item small { color: #9297a0; font-size: 9px; }
+.mobile-scrim { backdrop-filter: blur(2px); }
+
+.satim-logo {
+  display: block;
+  object-fit: contain;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  flex: 0 0 auto;
+}
+.sidebar-head .satim-logo { width: 52px; height: 52px; }
+.brand-small .satim-logo-small { width: 43px; height: 43px; }
+.login-brand .satim-logo { width: 142px; height: 142px; }
+.brand { gap: 0; }
+.login-brand { gap: 0; }
+.sidebar-head { height: 96px; }
+.sidebar:not(.collapsed) .sidebar-head .satim-logo { width: 78px; height: 78px; }
+.sidebar.collapsed .sidebar-head { height: 78px; }
+.sidebar.collapsed .sidebar-head .satim-logo { width: 50px; height: 50px; }
+.workspace-brand-tag { color: #e63950; font-size: 10px; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; max-width: 90px; flex: 0 0 90px; }
+.sidebar.collapsed .workspace-brand-tag { display: none; }
+
+.recharts-cartesian-axis-tick-value { font-size: 13px !important; }
+.recharts-tooltip-wrapper, .recharts-default-tooltip { font-size: 13px !important; }
+.event-row, .recent-alert, .peak-row { min-height: 54px; }
+.event-kpis .panel, .infra-stat { min-height: 112px; }
+.chat-panel, .calendar-panel { overflow: hidden; }
+.theme-toggle { border-radius: 8px; }
+
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .kpi-card,
+html[data-theme="dark"] .forecast-summary,
+html[data-theme="dark"] .modal-card {
+  border-color: var(--surface-border);
+  box-shadow: var(--surface-shadow);
+}
+html[data-theme="dark"] .panel:hover,
+html[data-theme="dark"] .kpi-card:hover { box-shadow: var(--surface-shadow-hover); }
+html[data-theme="dark"] .modal-card { box-shadow: var(--dialog-shadow); }
+html[data-theme="dark"] .satim-logo { background: transparent; }
+
+@media (max-width: 1200px) {
+  .page-wrap { padding: 24px 22px 40px; }
+  .dashboard-lower-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .page-wrap { padding: 21px 18px 36px; }
+  .page-heading { align-items: flex-start; }
+}
+@media (max-width: 600px) {
+  .page-wrap { padding: 17px 12px 28px; }
+  .dashboard-lower-grid { grid-template-columns: 1fr; }
+  .dashboard-lower-grid .bank-panel { grid-column: auto; }
+  .panel, .forecast-panel { padding: 16px; }
+  .login-brand .satim-logo { width: 112px; height: 112px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel, .kpi-card, .primary-button, .outline-button, .demo-button { transition: none !important; }
+}

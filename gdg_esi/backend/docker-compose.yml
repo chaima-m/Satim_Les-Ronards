@@ -1,0 +1,53 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: forecast
+      POSTGRES_PASSWORD: forecast
+      POSTGRES_DB: transaction_forecast
+    volumes: ["postgres_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U forecast -d transaction_forecast"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  api:
+    build: .
+    env_file: .env
+    ports: ["8088:8000"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATASET_DIR: /data/student_pack_devFest
+      DEPLOY_FINAL_DIR: /models/deploy_final
+    volumes:
+      - .:/app:ro
+      - ../student_pack_devFest:/data/student_pack_devFest:ro
+      - ../../deploy_final:/models/deploy_final:ro
+    command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=2).read()"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 30s
+  forecast-alert-worker:
+    build: .
+    env_file: .env
+    depends_on:
+      db:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+    environment:
+      DATASET_DIR: /data/student_pack_devFest
+      DEPLOY_FINAL_DIR: /models/deploy_final
+      FORECAST_ALERT_INTERVAL_SECONDS: ${FORECAST_ALERT_INTERVAL_SECONDS:-300}
+    volumes:
+      - .:/app:ro
+      - ../student_pack_devFest:/data/student_pack_devFest:ro
+      - ../../deploy_final:/models/deploy_final:ro
+    command: python -m app.workers.forecast_alerts
+volumes:
+  postgres_data:
